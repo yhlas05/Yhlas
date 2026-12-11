@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Flipbook Studio</title>
+  <meta name="description" content="Make flip books from PDF files and images.">
+  <meta name="theme-color" content="#2b2340">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="icon" href="icons/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a href="#/" class="brand"><img src="icons/icon.svg" alt="" width="30" height="30"><span>Flipbook Studio</span></a>
+    <span class="spacer"></span>
+    <button id="installBtn" class="btn small" hidden>Install app</button>
+  </header>
+  <main id="view"></main>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <div id="progress" hidden>
+    <div class="progress-card">
+      <p id="progressText">Working…</p>
+      <div class="bar"><div id="progressBar"></div></div>
+    </div>
+  </div>
+  <noscript>Flipbook Studio needs JavaScript to run.</noscript>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
