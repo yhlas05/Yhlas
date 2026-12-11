@@ -1,4 +1,8 @@
 # Netlify settings for Flipbook Studio
+# The app needs no build step: Netlify publishes the files as they are.
+[build]
+  publish = "."
+  command = ""
 
 # Always check for a new service worker, so installed apps pick up updates.
 [[headers]]
