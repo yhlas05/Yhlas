@@ -18,8 +18,15 @@ python3 -m http.server 8000
 ```
 Then open http://localhost:8000.
 
+## Put it online with Netlify
+1. Build the zip: `./make-netlify.sh` (creates `releases/flipbook-studio-netlify-<version>.zip`).
+2. Unzip it.
+3. **First time:** drag the unzipped folder onto https://app.netlify.com/drop and sign in to keep the site.
+4. **Updates:** open the site in Netlify → **Deploys** → drag the new unzipped folder onto the drop area.
+   The address stays the same.
+
 ## Install as an app
-The app must be served over **https** (for example GitHub Pages, Netlify or Cloudflare Pages).
+The app must be served over **https** (Netlify does this for you).
 - **Computer:** open it in Chrome or Edge and click **Install app** (or the install icon in the address bar).
 - **Android:** open it in Chrome, then tap **Install app**, or menu ⋮ → **Add to Home screen / Install app**.
 
